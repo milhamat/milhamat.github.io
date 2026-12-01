@@ -7,6 +7,7 @@ Single-page scrolling portfolio of Muhammad Ilham Ashiddiq Tresnawan — plain H
 | What | File |
 | --- | --- |
 | All text (EN + ID), experience, education, skills, projects | `assets/js/data.js` |
+| Research & publications | **automatic**: `.github/workflows/update-publications.yml` runs every Monday, fetches Google Scholar + OpenAlex and rewrites `assets/js/publications.js` (settings: `tools/publications.config.json`). Manual additions, corrections and hidden items: `assets/js/research.js` |
 | Student guidance projects by cohort (PDF) | `assets/guidance/<cohort>/` + `assets/guidance/guidance.js` (see the README there) |
 | Compress a new PDF + make its cover | `python tools/compress_pdf.py file.pdf --cohort 2025 --name short-name` (needs `pip install pikepdf pillow pymupdf`) |
 | CV download | `assets/docs/CV-Muhammad-Ilham-Ashiddiq-Tresnawan.pdf` (replace the file, keep the name) |
